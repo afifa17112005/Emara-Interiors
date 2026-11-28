@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="description" content="Emara Interiors creates bespoke kitchens, wardrobes, beds and complete interiors." />
+    <title>Emara Interiors — Designed Around Your Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Emara Interiors home"><img src="pics/emara-logo.png" alt="" /></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="menu-toggle-label">Menu</span>
+            <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="#work">Our work</a>
+            <a href="#services">Interior solutions</a>
+            <a href="#approach">Our process</a>
+            <a class="nav-contact" href="#contact">Book a consultation <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> BESPOKE INTERIORS</p>
+                <h1 id="hero-title">Where every detail feels <em>at home.</em></h1>
+                <p class="hero-intro">Thoughtfully designed kitchens, wardrobes and living spaces—crafted to reflect your taste and make every day feel effortless.</p>
+                <a class="text-link" href="#work">Explore our work <span aria-hidden="true">↘</span></a>
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    <p>Designed by you.<br />Perfected by Emara.</p>
+                </div>
+            </div>
+            <div class="hero-image" id="featured-slideshow" role="region" aria-roledescription="carousel" aria-label="Featured Emara interiors">
+                <div class="hero-slides">
+                    <div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3" data-caption="Bespoke kitchen">
+                        <img src="pics/luxury deco finish kitchen.jpg" alt="Luxury kitchen with elegant teal cabinetry" fetchpriority="high" />
+                    </div>
+                    <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" data-caption="Statement TV wall">
+                        <img src="pics/hero-tv-wall.jpg" alt="Contemporary bedroom with a dramatic timber TV wall" />
+                    </div>
+                    <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" data-caption="A restful bedroom">
+                        <img src="pics/hero-bedroom.jpg" alt="Warm neutral bedroom with soft natural light and layered textures" />
+                    </div>
+                </div>
+                <div class="image-caption"><span class="slide-count" aria-live="polite">01 / 03</span><span class="slide-caption">Bespoke kitchen</span></div>
+                <div class="image-stamp" aria-hidden="true"><span>SPACES WITH</span><strong>purpose</strong><span>AND SOUL</span></div>
+                <div class="slide-controls" aria-label="Slideshow controls">
+                    <button class="slide-arrow" type="button" data-slide-direction="-1" aria-label="Previous photo">←</button>
+                    <div class="slide-dots" role="group" aria-label="Choose a photo">
+                        <button class="slide-dot is-active" type="button" aria-label="Show photo 1" aria-pressed="true"></button>
+                        <button class="slide-dot" type="button" aria-label="Show photo 2" aria-pressed="false"></button>
+                        <button class="slide-dot" type="button" aria-label="Show photo 3" aria-pressed="false"></button>
+                    </div>
+                    <button class="slide-arrow" type="button" data-slide-direction="1" aria-label="Next photo">→</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro-strip" aria-label="Our design values">
+            <p>TAILOR-MADE FOR YOU</p><span></span>
+            <p>PREMIUM FINISHES</p><span></span>
+            <p>CRAFTED WITH CARE</p>
+        </section>
+
+        <section class="work-section section-shell" id="work" aria-labelledby="work-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2 id="work-title">Spaces made for real life.</h2>
+                </div>
+                <p class="section-description">A selection of kitchens, storage, bedrooms and furniture designed and finished by Emara Interiors.</p>
+            </div>
+            <div class="project-grid">
+                <a class="project-card" href="kitchen.html" aria-label="View the Luxury Kitchen inspiration gallery">
+                    <img src="pics/luxury deco finish kitchen.jpg" alt="Luxury contemporary kitchen" loading="lazy" />
+                    <div class="project-meta"><h3>Luxury Kitchen</h3><span>EMARA INTERIORS · VIEW GALLERY ↗</span></div>
+                </a>
+                <a class="project-card project-card-velvet" href="velvet-bedroom.html" aria-label="View the Velvet Bedroom inspiration gallery">
+                    <img src="pics/velvet-bedroom-user.png" alt="Deep red velvet bed with a diamond-tufted headboard and matching base" loading="lazy" />
+                    <div class="project-meta"><h3>Velvet Bedroom</h3><span>EMARA INTERIORS · VIEW GALLERY ↗</span></div>
+                </a>
+                <a class="project-card" href="bedroom-storage.html" aria-label="View the Bedroom and Storage inspiration gallery">
+                    <img src="pics/5a950ae0-b290-4a0c-9233-a449b21da9c6.jpg" alt="Contemporary bedroom with built-in storage" loading="lazy" />
+                    <div class="project-meta"><h3>Bedroom &amp; Storage</h3><span>EMARA INTERIORS · VIEW GALLERY ↗</span></div>
+                </a>
+                <a class="project-card" href="living-room-storage.html" aria-label="View the Living Room Storage inspiration gallery">
+                    <img src="pics/Tv unit.jpg" alt="Contemporary TV unit" loading="lazy" />
+                    <div class="project-meta"><h3>Living Room Storage</h3><span>EMARA INTERIORS · VIEW GALLERY ↗</span></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="bespoke-section" id="services" aria-labelledby="bespoke-title">
+            <div class="bespoke-copy">
+                <p class="eyebrow">INTERIOR SOLUTIONS</p>
+                <h2 id="bespoke-title">Designed around you.<br /><em>Built to belong.</em></h2>
+                <p>From a single statement piece to a complete home, we plan every detail around how you live—combining useful storage, refined finishes and lasting workmanship.</p>
+                <ul class="bespoke-list" aria-label="Interior solutions">
+                    <li>Modular kitchens</li>
+                    <li>Wardrobes &amp; storage</li>
+                    <li>Beds &amp; headboards</li>
+                    <li>TV units &amp; media walls</li>
+                    <li>Kids' furniture</li>
+                    <li>Custom furniture</li>
+                </ul>
+                <a class="text-link" href="#contact">Start your design <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="bespoke-visuals">
+                <div class="bespoke-gallery">
+                    <figure class="bespoke-photo">
+                        <img src="pics/kids cupboard.jpg" alt="Custom kids cupboard and storage" loading="lazy" />
+                        <figcaption>Smart storage</figcaption>
+                    </figure>
+                    <figure class="bespoke-photo">
+                        <img src="pics/Elevate bookcase.jpg" alt="Modern bookcase" loading="lazy" />
+                        <figcaption>Custom cabinetry</figcaption>
+                    </figure>
+                    <figure class="bespoke-photo">
+                        <img src="pics/Duko finish with Teflon glass shutters.jpg" alt="Premium kitchen shutters with a Duko finish" loading="lazy" />
+                        <figcaption>Premium finishes</figcaption>
+                    </figure>
+                    <figure class="bespoke-photo">
+                        <img src="pics/designed-around-you-study.png" alt="Custom study with built-in blue cabinets and shelving" loading="lazy" />
+                        <figcaption>Made-to-measure study</figcaption>
+                    </figure>
+                    <figure class="bespoke-photo">
+                        <img src="pics/designed-around-you-wardrobe.png" alt="Custom light wood wardrobe with integrated drawers" loading="lazy" />
+                        <figcaption>Custom wardrobe</figcaption>
+                    </figure>
+                    <figure class="bespoke-photo">
+                        <img src="pics/designed-around-you-living-room.jpg" alt="Warm modern living room with lounge seating and natural light" loading="lazy" />
+                        <figcaption>Living spaces</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="approach-section" id="approach" aria-labelledby="approach-title">
+            <div class="approach-image">
+                <img src="pics/approach-kitchen.png" alt="Bright cream kitchen with patterned tile backsplash and dark countertops" loading="lazy" />
+                <span>FROM CONCEPT TO COMPLETION</span>
+            </div>
+            <div class="approach-copy">
+                <p class="eyebrow">OUR APPROACH</p>
+                <h2 id="approach-title">Good design begins with listening.</h2>
+                <p>We understand your space, your routine and your vision, then bring it together through thoughtful layouts, practical materials and beautifully coordinated finishes.</p>
+                <a class="text-link" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a>
+                <div class="approach-mark" aria-hidden="true">E.</div>
+            </div>
+        </section>
+
+        <section class="reviews-section section-shell" aria-labelledby="promise-title">
+            <div class="reviews-heading">
+                <p class="eyebrow">THE EMARA PROMISE</p>
+                <h2 id="promise-title">Made for your way of living.</h2>
+                <p>One team, one clear vision and attention to every detail—from the first sketch to final installation.</p>
+            </div>
+            <div class="reviews-grid">
+                <figure class="review-card">
+                    <span class="review-mark" aria-hidden="true">01</span>
+                    <blockquote>Design that understands how you move, work, gather and rest in your home.</blockquote>
+                    <figcaption>Personal <span>· By design</span></figcaption>
+                </figure>
+                <figure class="review-card">
+                    <span class="review-mark" aria-hidden="true">02</span>
+                    <blockquote>Carefully selected materials and finishes that bring warmth, style and durability together.</blockquote>
+                    <figcaption>Quality <span>· In every detail</span></figcaption>
+                </figure>
+                <figure class="review-card">
+                    <span class="review-mark" aria-hidden="true">03</span>
+                    <blockquote>Accurate planning and considered execution for a smooth journey from concept to completion.</blockquote>
+                    <figcaption>Craft <span>· With confidence</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="contact-intro">
+                <p class="eyebrow">YOUR HOME, YOUR WAY</p>
+                <h2 id="contact-title">Let’s make your next space <em>Emara.</em></h2>
+                <p>Tell us a little about your project. Our design team can help you explore ideas, materials and the right solution for your home.</p>
+                <div class="contact-details" aria-label="Contact details">
+                    <a href="mailto:emarainteriors13@gmail.com">emarainteriors13@gmail.com</a>
+                    <a href="tel:9944698257">9944698257</a>
+                    <span>Based in Bengaluru</span>
+                </div>
+                <div class="contact-promise">
+                    <span aria-hidden="true">01</span>
+                    <p><strong>A conversation, not a commitment</strong><br />Share your plans and we’ll help you find a thoughtful way forward.</p>
+                </div>
+                <div class="contact-promise">
+                    <span aria-hidden="true">02</span>
+                    <p><strong>Designed around your home</strong><br />Every recommendation starts with your needs, space and style.</p>
+                </div>
+            </div>
+            <form class="consultation-form" id="consultation-form" action="https://formspree.io/f/xyewapoz" method="POST">
+                <h3>Request a design consultation</h3>
+                <p class="form-intro">Fill in your details and tell us what you have in mind.</p>
+                <input type="hidden" name="_subject" value="New Emara Interiors consultation request" />
+                <label>
+                    <span>Your name</span>
+                    <input type="text" name="name" autocomplete="name" placeholder="Enter your name" required />
+                </label>
+                <label>
+                    <span>Phone number</span>
+                    <input type="tel" name="phone" autocomplete="tel" placeholder="Enter your phone number" required />
+                </label>
+                <label>
+                    <span>Email address <small>Optional</small></span>
+                    <input type="email" name="email" autocomplete="email" placeholder="you@example.com" />
+                </label>
+                <label>
+                    <span>City</span>
+                    <input type="text" name="city" autocomplete="address-level2" placeholder="Where is your home?" />
+                </label>
+                <label class="form-wide">
+                    <span>What would you like to design?</span>
+                    <select name="service" required>
+                        <option value="" disabled selected>Select a project type</option>
+                        <option>Complete home interiors</option>
+                        <option>Kitchen</option>
+                        <option>Wardrobe and storage</option>
+                        <option>Bedroom</option>
+                        <option>TV unit or media wall</option>
+                        <option>Custom furniture</option>
+                    </select>
+                </label>
+                <label class="form-wide">
+                    <span>Tell us about your project <small>Optional</small></span>
+                    <textarea name="message" rows="3" placeholder="Your ideas, requirements or timeline"></textarea>
+                </label>
+                <button type="submit" class="form-submit">Send consultation request <span aria-hidden="true">↗</span></button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="wordmark" href="#home" aria-label="Emara Interiors home"><img src="pics/emara-logo.png" alt="" /></a>
+        <p>Thoughtful interiors. Beautifully lived.</p>
+        <div class="footer-contact" aria-label="Contact details">
+            <a href="mailto:emarainteriors13@gmail.com">emarainteriors13@gmail.com</a>
+            <a href="tel:9944698257">9944698257</a>
+            <span>Based in Bengaluru</span>
+        </div>
+        <span>INTERIORS · FURNITURE · STORAGE</span>
+        <span>© <span id="current-year">2026</span> EMARA INTERIORS</span>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/919944698257" target="_blank" rel="noopener noreferrer" aria-label="Chat with Emara Interiors on WhatsApp">
+        <img src="pics/whatsapp.svg" alt="" />
+    </a>
+    <script src="script.js"></script>
+</body>
+</html>
